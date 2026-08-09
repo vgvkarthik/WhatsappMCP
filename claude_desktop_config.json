@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whatsapp-reader": {
+      "command": "node",
+      "args": ["/Users/YOUR_USERNAME/whatsapp-mcp-playwright/index.js"]
+    }
+  }
+}

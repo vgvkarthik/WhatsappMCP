@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-mcp-playwright",
+  "version": "1.0.0",
+  "description": "MCP server that reads WhatsApp Web messages and downloads media using Playwright",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npx playwright install chromium",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.40.0",
+    "zod": "^3.22.4"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
